@@ -43,3 +43,15 @@
 .download-all{background:#252d3a;color:#fff;border-color:#485466}
 .graph-card .chart{margin-top:14px}
 @media(max-width:520px){.export-row{align-items:flex-start;flex-direction:column}.download-all{width:100%}.graph-head{flex-wrap:wrap}.graph-actions{width:100%}.graph-action{flex:1}.graph-card .chart{height:220px}}
+
+/* Premium graph presentation */
+.graph-card{position:relative;overflow:hidden;padding:18px 18px 14px;background:linear-gradient(145deg,#171d28 0%,#121720 100%);border-color:#303947;box-shadow:0 10px 28px #0002;transition:border-color .2s,transform .2s,box-shadow .2s}
+.graph-card:hover{border-color:#465366;transform:translateY(-2px);box-shadow:0 14px 32px #0004}
+.graph-head{align-items:center;padding-bottom:13px;border-bottom:1px solid #ffffff0c}
+.graph-head h3{font-size:14px;font-weight:750;letter-spacing:.15px;color:#f4f6fa;margin:0 0 5px}
+.graph-head p{font-size:10px;letter-spacing:.15px;color:#8f9aaa}
+.graph-actions .graph-action{background:#202937;border-color:#344153;padding:7px 11px;font-size:10px;border-radius:8px}
+.graph-actions .graph-action:hover{background:#2b3748;border-color:#66758a}
+.graph-card .chart{height:285px;margin-top:14px}
+.export-row{background:linear-gradient(100deg,#171e29,#111720);border-color:#303947}
+@media(max-width:760px){.graph-card{padding:14px 12px 12px}.graph-card .chart{height:250px}.graph-head{align-items:flex-start}}
