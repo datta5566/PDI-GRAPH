@@ -32,3 +32,14 @@
 .groove-btn{border-left:3px solid var(--blue)!important}.groove-btn span{color:#65aaff!important;background:#4b9bfa1a!important}
 .analysis-btn:hover{transform:translateY(-1px)!important;background:#202631!important}
 @media(max-width:520px){.analysis-buttons{max-width:100%!important}.analysis-btn{height:54px!important;min-height:54px!important;padding:8px 11px!important;grid-template-columns:30px minmax(0,1fr) auto!important;gap:8px!important}.analysis-btn span{width:27px!important;height:27px!important}.analysis-btn strong{font-size:12px!important}.analysis-btn small{font-size:9px!important}}
+
+/* Graph export controls */
+.export-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#121720;color:var(--muted);font-size:12px;font-weight:700}
+.graph-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.graph-head>div:first-child{min-width:0}
+.graph-actions{display:flex;gap:6px;flex-shrink:0}
+.graph-action{appearance:none;border:1px solid #394251;border-radius:7px;background:#202631;color:#e7ebf2;padding:7px 10px;font:600 11px Inter,Arial,sans-serif;white-space:nowrap;cursor:pointer}
+.graph-action:hover{border-color:#8793a5;background:#2a3240}
+.download-all{background:#252d3a;color:#fff;border-color:#485466}
+.graph-card .chart{margin-top:14px}
+@media(max-width:520px){.export-row{align-items:flex-start;flex-direction:column}.download-all{width:100%}.graph-head{flex-wrap:wrap}.graph-actions{width:100%}.graph-action{flex:1}.graph-card .chart{height:220px}}
