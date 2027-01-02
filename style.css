@@ -55,3 +55,10 @@
 .graph-card .chart{height:285px;margin-top:14px}
 .export-row{background:linear-gradient(100deg,#171e29,#111720);border-color:#303947}
 @media(max-width:760px){.graph-card{padding:14px 12px 12px}.graph-card .chart{height:250px}.graph-head{align-items:flex-start}}
+
+
+/* Portrait graph layout: one full-width tall graph per row for clear labels and PNG export */
+.grid{grid-template-columns:minmax(0,1fr)!important;}
+.graph-card{width:100%;min-width:0;}
+.graph-card .chart{height:460px;min-height:460px;margin-top:16px;}
+@media(max-width:760px){.graph-card .chart{height:440px;min-height:440px;}}
